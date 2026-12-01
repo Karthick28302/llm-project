@@ -1,0 +1,27 @@
+SAP BUSINESS PROCESSES
+
+Procure-to-Pay (P2P)
+Procure-to-pay is the process of buying goods or services from a vendor and paying for them. It is mainly handled by the MM module for the purchasing steps and the FI module for the payment steps.
+Step 1: Purchase requisition. An employee requests material or services. In SAP the transaction is ME51N.
+Step 2: Purchase order. The purchasing department creates a purchase order and sends it to the vendor. The transaction is ME21N.
+Step 3: Goods receipt. When the goods arrive, the warehouse posts a goods receipt against the purchase order. The transaction is MIGO. The stock increases and an accounting entry is created automatically in FI.
+Step 4: Invoice verification. The vendor sends an invoice, and the accounts payable team enters it and checks it against the purchase order and goods receipt. The transaction is MIRO. This comparison is called a three-way match.
+Step 5: Payment. The company pays the vendor, usually with the automatic payment program, transaction F110.
+
+Order-to-Cash (O2C)
+Order-to-cash is the process of selling goods to a customer and receiving payment. It is mainly handled by the SD module with FI.
+Step 1: Inquiry and quotation. The customer asks for a price and the company sends a quotation.
+Step 2: Sales order. The customer confirms the purchase and a sales order is created. The transaction is VA01.
+Step 3: Delivery. The warehouse picks and packs the goods and a delivery is created. The transaction is VL01N.
+Step 4: Goods issue. The goods leave the warehouse, which reduces the stock.
+Step 5: Billing. An invoice is created for the customer. The transaction is VF01.
+Step 6: Payment. The customer pays the invoice and the incoming payment is posted in FI, for example with transaction F-28.
+
+Plan-to-Produce
+Plan-to-produce is the process of manufacturing products. It is handled by the PP module. Planners use the bill of material, which lists all components needed for a product, and the routing, which lists the production steps. Material requirements planning, called MRP, calculates what must be bought or produced and when. A production order is created, components are issued, and the finished product is received into stock.
+
+Record-to-Report (R2R)
+Record-to-report is the financial closing process. All business transactions are recorded in the general ledger in FI. At the end of a period, accountants run closing activities and produce financial statements such as the balance sheet and profit and loss statement.
+
+Useful transaction codes
+ME21N creates a purchase order. MIGO posts goods movements such as goods receipt. MIRO enters an incoming invoice. VA01 creates a sales order. VF01 creates a billing document. MM01 creates a material master. FB01 posts a general ledger document. F110 runs the automatic payment program. SE38 and SE80 are used by ABAP developers.

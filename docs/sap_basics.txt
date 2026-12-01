@@ -1,0 +1,35 @@
+SAP BASICS
+
+What is SAP?
+SAP stands for Systems, Applications and Products in Data Processing. It is a German software company founded in 1972 and headquartered in Walldorf, Germany. SAP is best known for its ERP software. ERP stands for Enterprise Resource Planning. An ERP system connects the different departments of a company, such as finance, purchasing, sales, production and human resources, in one system with one shared database. This avoids duplicate data and gives managers real-time information.
+
+SAP ECC and SAP S/4HANA
+SAP ECC (ERP Central Component) is the older SAP ERP suite. SAP S/4HANA is the current generation of the SAP ERP suite. It runs on the SAP HANA in-memory database, which is very fast because data is processed in memory. S/4HANA has a simpler data model than ECC and uses the SAP Fiori user interface, which works in a web browser and on mobile devices. Many companies are migrating from ECC to S/4HANA.
+
+SAP GUI and SAP Fiori
+SAP GUI is the traditional desktop interface used to run SAP. Users open screens by typing transaction codes, also called t-codes, in the command field. SAP Fiori is the modern, role-based web interface made of tiles. Each tile opens an app for a specific task.
+
+Main SAP modules
+FI (Financial Accounting) handles the general ledger, accounts payable, accounts receivable and asset accounting. It produces the balance sheet and profit and loss statements.
+CO (Controlling) handles cost centers, profit centers, internal orders and product costing. It is used for internal cost management.
+MM (Materials Management) handles procurement, purchasing, inventory management and invoice verification.
+SD (Sales and Distribution) handles customer inquiries, quotations, sales orders, deliveries and billing.
+PP (Production Planning) handles production orders, bills of material, routings and material requirements planning.
+QM (Quality Management) handles inspections and quality control.
+PM (Plant Maintenance) handles maintenance of equipment and machines.
+WM and EWM (Warehouse Management) handle storage locations inside warehouses.
+HCM (Human Capital Management) handles employee data, payroll and time management.
+PS (Project System) handles project planning and tracking.
+Modules are integrated. For example, when goods are received in MM, the stock value is posted automatically to FI.
+
+Organizational structure
+The client is the highest level in SAP and represents a separate business entity with its own data. A company code is an independent legal entity that has its own financial statements. A plant is a location where goods are produced or stored. A storage location is a place inside a plant where stock is kept. A purchasing organization is responsible for buying materials from vendors. A sales organization is responsible for selling products to customers.
+
+Master data
+Master data is data that stays stable over time and is used in many transactions. The material master holds data about products and materials. The vendor master holds data about suppliers. The customer master holds data about buyers. In SAP S/4HANA, vendors and customers are created through the Business Partner transaction BP. In SAP ECC, transactions such as XK01 for vendors and XD01 for customers were used. The material master is created with transaction MM01.
+
+ABAP and SAP Basis
+ABAP stands for Advanced Business Application Programming. It is the programming language of SAP, used to build reports, interfaces, forms and enhancements. SAP Basis is the technical administration area of SAP. Basis consultants install the system, manage users and authorizations, monitor performance and handle transports between systems.
+
+Common SAP roles
+A functional consultant configures a business module such as MM, SD or FI. An ABAP developer writes custom programs. A Basis administrator manages the technical system. A business analyst connects business needs with SAP solutions. A key user is an employee who uses the system daily and supports other users.
